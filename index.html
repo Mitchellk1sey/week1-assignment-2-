@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Tip Calculator</title>
+      <!-- I used the console to check my math and make sure the values were updating correctly -->
+</head>
+<body>
+
+<script>
+let bill = prompt("Enter your bill amount:");
+console.log("User entered:", bill);
+
+bill = Number(bill);
+console.log("Converted to number:", bill);
+
+let taxed = bill + (bill * 0.07);
+console.log("After tax:", taxed);
+
+let tip = taxed * 0.15;
+console.log("Tip amount:", tip);
+
+let total = taxed + tip;
+console.log("Final total:", total);
+
+alert("Your total bill is: $" + total.toFixed(2));
+</script>
+
+</body>
+</html>
